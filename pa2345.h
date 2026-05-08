@@ -47,6 +47,7 @@ static const char * const log_loop_operation_fmt =
 
 int request_cs(const void * self);
 int release_cs(const void * self);
+// aAPI of APS, OPS RAM all targets used this object.
 
 //------------------------------------------------------------------------------
 // Functions below are implemented by lector
